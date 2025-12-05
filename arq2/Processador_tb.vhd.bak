@@ -1,0 +1,138 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.STD_LOGIC_ARITH.ALL;
+use IEEE.STD_LOGIC_UNSIGNED.ALL;
+
+entity tb_Processador is
+end tb_Processador;
+
+architecture Behavioral of tb_Processador is
+
+    -- Component declaration for the Processador
+    component Processador
+        Port (
+            Funct : in STD_LOGIC_VECTOR(1 downto 0); 
+            A : in STD_LOGIC_VECTOR(2 downto 0); 
+            B : in STD_LOGIC_VECTOR(2 downto 0); 
+            RESULT : out STD_LOGIC_VECTOR(3 downto 0); 
+            Zero : out STD_LOGIC; 
+            clk : in STD_LOGIC; 
+            reset : in STD_LOGIC; 
+            confirmar : in STD_LOGIC; 
+            seg1 : out STD_LOGIC_VECTOR(6 downto 0); 
+            seg2 : out STD_LOGIC_VECTOR(6 downto 0); 
+            seg3 : out STD_LOGIC_VECTOR(6 downto 0); 
+            seg4 : out STD_LOGIC_VECTOR(6 downto 0); 
+            A_LED : out STD_LOGIC_VECTOR(3 downto 0);
+            B_LED : out STD_LOGIC_VECTOR(3 downto 0)
+        );
+    end component;
+
+    -- Signals to connect to the DUT (Device Under Test)
+    signal Funct_tb : STD_LOGIC_VECTOR(1 downto 0) := "00";
+    signal A_tb : STD_LOGIC_VECTOR(2 downto 0) := "000";
+    signal B_tb : STD_LOGIC_VECTOR(2 downto 0) := "000";
+    signal RESULT_tb : STD_LOGIC_VECTOR(3 downto 0);
+    signal Zero_tb : STD_LOGIC;
+    signal clk_tb : STD_LOGIC := '0';
+    signal reset_tb : STD_LOGIC := '0';
+    signal confirmar_tb : STD_LOGIC := '0';
+    signal seg1_tb : STD_LOGIC_VECTOR(6 downto 0);
+    signal seg2_tb : STD_LOGIC_VECTOR(6 downto 0);
+    signal seg3_tb : STD_LOGIC_VECTOR(6 downto 0);
+    signal seg4_tb : STD_LOGIC_VECTOR(6 downto 0);
+    signal A_LED_tb : STD_LOGIC_VECTOR(3 downto 0);
+    signal B_LED_tb : STD_LOGIC_VECTOR(3 downto 0);
+
+    -- Clock generation
+    constant clk_period : time := 10 ns;
+    begin
+        -- Instantiate the Unit Under Test (UUT)
+        UUT: Processador
+        port map (
+            Funct => Funct_tb,
+            A => A_tb,
+            B => B_tb,
+            RESULT => RESULT_tb,
+            Zero => Zero_tb,
+            clk => clk_tb,
+            reset => reset_tb,
+            confirmar => confirmar_tb,
+            seg1 => seg1_tb,
+            seg2 => seg2_tb,
+            seg3 => seg3_tb,
+            seg4 => seg4_tb,
+            A_LED => A_LED_tb,
+            B_LED => B_LED_tb
+        );
+
+    -- Clock process definitions
+    clk_process :process
+    begin
+        clk_tb <= '0';
+        wait for clk_period/2;
+        clk_tb <= '1';
+        wait for clk_period/2;
+    end process;
+
+    -- Stimulus process
+    stim_proc: process
+    begin		
+        -- hold reset state for 20 ns.
+        wait for 20 ns;  
+        reset_tb <= '1';
+        
+        -- Test case 1
+        -- Initialize Inputs
+        Funct_tb <= "00";
+        A_tb <= "001";
+        B_tb <= "010";
+        confirmar_tb <= '0';
+        wait for clk_period;
+        confirmar_tb <= '1';
+        wait for 2*clk_period;
+        confirmar_tb <= '0';
+        
+        -- Add more test cases as needed
+        -- Test case 2
+        wait for 20 ns;
+        Funct_tb <= "01";
+        A_tb <= "011";
+        B_tb <= "001";
+        confirmar_tb <= '0';
+        wait for clk_period;
+        confirmar_tb <= '1';
+        wait for 2*clk_period;
+        confirmar_tb <= '0';
+
+        -- Test case 3
+        wait for 20 ns;
+        Funct_tb <= "10";
+        A_tb <= "100";
+        B_tb <= "011";
+        confirmar_tb <= '0';
+        wait for clk_period;
+        confirmar_tb <= '1';
+        wait for 2*clk_period;
+        confirmar_tb <= '0';
+
+        -- Test case 4
+        wait for 20 ns;
+        Funct_tb <= "11";
+        A_tb <= "111";
+        B_tb <= "111";
+        confirmar_tb <= '0';
+        wait for clk_period;
+        confirmar_tb <= '1';
+        wait for 2*clk_period;
+        confirmar_tb <= '0';
+
+        -- Wait for 100 ns for global reset to finish
+        wait for 100 ns;
+        
+        -- Add stimulus here
+
+        wait;
+    end process;
+
+end Behavioral;

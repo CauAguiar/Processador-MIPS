@@ -1,0 +1,21 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vcom -93 -work work {D:/Arquivos HD/Imagens/arq2/UnidadeDeControle.vhd}
+vcom -93 -work work {D:/Arquivos HD/Imagens/arq2/ULA.vhd}
+vcom -93 -work work {D:/Arquivos HD/Imagens/arq2/Display7Segmentos.vhd}
+vcom -93 -work work {D:/Arquivos HD/Imagens/arq2/RegisterFile.vhd}
+vcom -93 -work work {D:/Arquivos HD/Imagens/arq2/Processador.vhd}
+
+vcom -93 -work work {D:/Arquivos HD/Imagens/arq2/Processador_tb.vhd}
+
+vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneii -L rtl_work -L work -voptargs="+acc"  Processador_tb
+
+add wave *
+view structure
+view signals
+run -all

@@ -1,0 +1,421 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\Arquivos HD\Documentos\GitHub\mips_arq1\arq2\simulation\modelsim
+Ebancoregistradores
+Z1 w1721352539
+Z2 DPx4 ieee 11 numeric_std 0 22 O3PF8EB`?j9=z7KT`fn941
+Z3 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z4 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z5 dD:\Arquivos HD\Documentos\GitHub\mips_arq1\arq2\simulation\modelsim
+Z6 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/BancoRegistradores.vhd
+Z7 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/BancoRegistradores.vhd
+l0
+L6
+V2a=knXGXLIU=kIKnaGG8;1
+Z8 OV;C;10.1d;51
+31
+Z9 !s108 1721356526.753000
+Z10 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/BancoRegistradores.vhd|
+Z11 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/BancoRegistradores.vhd|
+Z12 o-93 -work work -O0
+Z13 tExplicit 1
+!s100 O5<bMEimbG]bzYl7Z2ZYS3
+!i10b 1
+Acomportamental
+R2
+R3
+R4
+Z14 DEx4 work 18 bancoregistradores 0 22 2a=knXGXLIU=kIKnaGG8;1
+l45
+L20
+Vmff_UAZc6WcESS7GFb0NY1
+R8
+31
+R9
+R10
+R11
+R12
+R13
+!s100 b=JnD:`Na[RWiS?8cQDXY2
+!i10b 1
+Econtrole
+Z15 w1721353925
+R3
+R4
+R5
+Z16 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Controle.vhd
+Z17 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Controle.vhd
+l0
+L5
+V76:RF<jdnH4XjK7dQY9O?0
+R8
+31
+Z18 !s108 1721356527.217000
+Z19 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Controle.vhd|
+Z20 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Controle.vhd|
+R12
+R13
+!s100 iB<QLnmi4fR87@4[[0gUU3
+!i10b 1
+Asubida
+R3
+R4
+Z21 DEx4 work 8 controle 0 22 76:RF<jdnH4XjK7dQY9O?0
+l16
+L14
+VAzf_ZBbnOlM;QnYoWTRL;2
+R8
+31
+R18
+R19
+R20
+R12
+R13
+!s100 f?8eW3ihDP?5oQl8HE<6A3
+!i10b 1
+Edisplay7segmentos
+Z22 w1721350384
+Z23 DPx4 ieee 15 std_logic_arith 0 22 4`Y?g_lkdn;7UL9IiJck01
+Z24 DPx4 ieee 18 std_logic_unsigned 0 22 RYmj;=TK`k=k>D@Cz`zoB3
+R3
+R4
+R5
+Z25 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Display7Segmentos.vhd
+Z26 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Display7Segmentos.vhd
+l0
+L6
+V39hLTT:@WFZ2HdDj8H2MO3
+R8
+31
+Z27 !s108 1721356527.700000
+Z28 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Display7Segmentos.vhd|
+Z29 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Display7Segmentos.vhd|
+R12
+R13
+!s100 4Wc>>K@LI6IS]W`YcRGjS0
+!i10b 1
+Abehavioral
+R23
+R24
+R3
+R4
+Z30 DEx4 work 17 display7segmentos 0 22 39hLTT:@WFZ2HdDj8H2MO3
+l17
+L16
+VFIaVLi3EJ=UUbXBGIn]fA1
+R8
+31
+R27
+R28
+R29
+R12
+R13
+!s100 ^[bF1PXRTjOmF8=0;d3Ta3
+!i10b 1
+Emux6to4
+Z31 w1721350574
+R3
+R4
+R5
+Z32 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/mux6to4.vhd
+Z33 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/mux6to4.vhd
+l0
+L5
+V8g1FfjQAMhgS2IYMfbXYJ3
+R8
+31
+Z34 !s108 1721356528.391000
+Z35 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/mux6to4.vhd|
+Z36 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/mux6to4.vhd|
+R12
+R13
+!s100 f=SL;S<j=<78<AldTn`Le3
+!i10b 1
+Abehavioral
+R3
+R4
+Z37 DEx4 work 7 mux6to4 0 22 8g1FfjQAMhgS2IYMfbXYJ3
+l14
+L13
+Vc^Iz=m5^eUAHV3b4gXjfU2
+R8
+31
+R34
+R35
+R36
+R12
+R13
+!s100 IGSOQ0?dA[?oiMhc>HHmL2
+!i10b 1
+Epc
+Z38 w1721351556
+R2
+R3
+R4
+R5
+Z39 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/PC.vhd
+Z40 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/PC.vhd
+l0
+L6
+VDHjmEZkWF<[ZP1Ej9[^0[1
+R8
+31
+Z41 !s108 1721356528.606000
+Z42 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/PC.vhd|
+Z43 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/PC.vhd|
+R12
+R13
+!s100 ?SF8G5WbV^M^=_XJ0XA^A1
+!i10b 1
+Aprogramcounter
+Z44 DEx4 work 19 resetar_registrador 0 22 8nfz;9A1kU;0aWWibMhA83
+Z45 DEx4 work 7 somador 0 22 BO_:XRI2lP@ldz2z>X[Tb0
+R2
+R3
+R4
+Z46 DEx4 work 2 pc 0 22 DHjmEZkWF<[ZP1Ej9[^0[1
+l20
+L15
+V7TEH;1fm3R`NncONL05G?0
+R8
+31
+R41
+R42
+R43
+R12
+R13
+!s100 zOG0BD<CkD4b:Vj[5ACEW2
+!i10b 1
+Eprocessador
+Z47 w1721355914
+R3
+R4
+R5
+Z48 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Processador.vhd
+Z49 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Processador.vhd
+l0
+L5
+Vi2:j5_HJ2EOVB;PBQ]:6A3
+R8
+31
+Z50 !s108 1721356528.828000
+Z51 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Processador.vhd|
+Z52 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/Processador.vhd|
+R12
+R13
+!s100 2NEPTe0kflgn;X=Hef>_T1
+!i10b 1
+Acomportamental
+R30
+R37
+R24
+R23
+Z53 DEx4 work 3 ula 0 22 DGC_??5a_1HFCNjZAYbJ=0
+R14
+Z54 DEx4 work 3 rom 0 22 _n>`@nH:Jh<ahie0TTTF=3
+R2
+R46
+R21
+R3
+R4
+Z55 DEx4 work 11 processador 0 22 i2:j5_HJ2EOVB;PBQ]:6A3
+l36
+L21
+V2P3CzLS2SLE0Y?4]<kRzT3
+R8
+31
+R50
+R51
+R52
+R12
+R13
+!s100 K@e1noGl6g@C2zADSA8Bf3
+!i10b 1
+Eresetar_registrador
+Z56 w1721351517
+R2
+R3
+R4
+R5
+Z57 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/resetar_registrador.vhd
+Z58 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/resetar_registrador.vhd
+l0
+L6
+V8nfz;9A1kU;0aWWibMhA83
+R8
+31
+Z59 !s108 1721356526.954000
+Z60 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/resetar_registrador.vhd|
+Z61 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/resetar_registrador.vhd|
+R12
+R13
+!s100 `YPXZL;>XV07EmzoY5;Re1
+!i10b 1
+Aregistrador
+R2
+R3
+R4
+R44
+l17
+L16
+VAGAS`Zkc:Hc47XZUX^b0n3
+R8
+31
+R59
+R60
+R61
+R12
+R13
+!s100 ]AVNcz[PCJW:_gUao6:H71
+!i10b 1
+Erom
+Z62 w1721352279
+R2
+R3
+R4
+R5
+Z63 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ROM.vhd
+Z64 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ROM.vhd
+l0
+L6
+V_n>`@nH:Jh<ahie0TTTF=3
+R8
+31
+Z65 !s108 1721356527.962000
+Z66 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ROM.vhd|
+Z67 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ROM.vhd|
+R12
+R13
+!s100 DLC>G?[zmS_`d49n;D<:f0
+!i10b 1
+Adados
+R2
+R3
+R4
+R54
+l29
+L15
+VO1gmgfemiaK`j`3TC5R4l0
+R8
+31
+R65
+R66
+R67
+R12
+R13
+!s100 zJdc>aiZUz:n>UgT>_5^j1
+!i10b 1
+Esomador
+Z68 w1721351587
+R2
+R3
+R4
+R5
+Z69 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/somador.vhd
+Z70 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/somador.vhd
+l0
+L6
+VBO_:XRI2lP@ldz2z>X[Tb0
+R8
+31
+Z71 !s108 1721356528.171000
+Z72 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/somador.vhd|
+Z73 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/somador.vhd|
+R12
+R13
+!s100 RVzf[Hn1aoJ`S[AjBU8^Z1
+!i10b 1
+Asoma
+R2
+R3
+R4
+R45
+l16
+L15
+VN`IoIe0K35AQad@`FWo7U3
+R8
+31
+R71
+R72
+R73
+R12
+R13
+!s100 a@dG]6]g]oHloe>>OcaDN1
+!i10b 1
+Etb_processador
+Z74 w1721356412
+R3
+R4
+R5
+Z75 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/tb_Processador.vhd
+Z76 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/tb_Processador.vhd
+l0
+L4
+VI[;6W^l^nha8]T[6VFjd;0
+!s100 mP@IdGG4WGa^m24a`QUgD1
+R8
+31
+!i10b 1
+Z77 !s108 1721356529.033000
+Z78 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/tb_Processador.vhd|
+Z79 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/tb_Processador.vhd|
+R12
+R13
+Abehavioral
+R55
+R3
+R4
+DEx4 work 14 tb_processador 0 22 I[;6W^l^nha8]T[6VFjd;0
+l20
+L7
+V;6M^FBgVQKm=FR5`[1@_h0
+!s100 lADaf2F3T]dRkX4=>jUQl1
+R8
+31
+!i10b 1
+R77
+R78
+R79
+R12
+R13
+Eula
+Z80 w1721158728
+R24
+R23
+R3
+R4
+R5
+Z81 8D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ULA.vhd
+Z82 FD:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ULA.vhd
+l0
+L7
+VDGC_??5a_1HFCNjZAYbJ=0
+R8
+31
+Z83 !s108 1721356527.485000
+Z84 !s90 -reportprogress|300|-93|-work|work|D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ULA.vhd|
+Z85 !s107 D:/Arquivos HD/Documentos/GitHub/mips_arq1/arq2/ULA.vhd|
+R12
+R13
+!s100 D4mcnnJ6hM49;c7BzAmO72
+!i10b 1
+Abehavioral
+R24
+R23
+R3
+R4
+R53
+l19
+L18
+V?cC:7o7kiIfJzizXUl>oH3
+R8
+31
+R83
+R84
+R85
+R12
+R13
+!s100 ]kFR=k12cL8ofiT88D;?21
+!i10b 1
